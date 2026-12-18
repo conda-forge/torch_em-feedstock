@@ -1,4 +1,4 @@
-{% set version = "0.11.1" %}
+{% set version = "0.11.2" %}
 
 package:
   name: torch_em
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/constantinpape/torch_em/archive/{{ version }}.tar.gz
-  sha256: 7eadfb1a187f4f33298cc3a48fa5e1fe56be1f35d01f9ebafca516351e5b44a6
+  sha256: a7f8d0a9e9e86865ae205f6ec1d4bdcb3bba66e891a000a8b791990f2c8fc71f
   patches:
     - fix_compile_test.patch
 
